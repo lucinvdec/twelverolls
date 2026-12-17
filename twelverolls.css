@@ -245,6 +245,7 @@
   border-right: 1px solid #d7d7d7;
   margin-top: -23px;
   text-transform: capitalize;
+  user-select: none;
 }
 
 .twr033{
@@ -436,6 +437,7 @@
   bottom: 10px;
   left: 0;
   right: 0;
+  user-select: none;
 }
 
 .twr048{
